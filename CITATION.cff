@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite both the associated paper and this repository (or the Zenodo record, if available)."
+title: "Human-in-the-Loop Generative AI for KOS Registry Publishing: Designing a Dual-Automation Workflow (Supplementary Materials)"
+type: software
+authors:
+  - family-names: Park
+    given-names: Ziyoung
+repository-code: "https://github.com/Ziyoung-Park/KOS_RFP"
+url: "https://github.com/Ziyoung-Park/KOS_RFP"
+license: "CC-BY-SA-4.0"
+keywords:
+  - knowledge organization systems
+  - KOS registries
+  - human-in-the-loop
+  - generative AI
+  - MediaWiki
+  - wikitext
+  - scripted transformation
+  - slot-based summarization
+abstract: "Supplementary materials for the paper on a human-in-the-loop, dual-automation workflow for publishing KOS-related RFP pages in a MediaWiki-based registry."
